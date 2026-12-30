@@ -1,0 +1,63 @@
+baseURL = 'https://example.org/'
+defaultContentLanguage = 'zh-tw'
+locale = 'zh-TW'
+title = 'Mjk2'
+theme = 'blowfish'
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  colorScheme = "blowfish"
+  defaultAppearance = "light"
+  autoSwitchAppearance = true
+  enableSearch = true
+  enableCodeCopy = true
+  mainSections = ["posts"]
+
+  [params.homepage]
+    layout = "page"
+
+  [params.article]
+    showDate = true
+    showReadingTime = true
+    showReadingProgress = true
+    showTableOfContents = true
+    showBreadcrumbs = true
+    showPagination = true
+    showTaxonomies = true
+    showZenMode = true
+
+  [params.list]
+    showSummary = true
+    cardView = true
+    groupByYear = true
+
+  [params.footer]
+    showAppearanceSwitcher = true
+    showScrollToTop = true
+
+[[menus.main]]
+  name = "文章"
+  pageRef = "posts"
+  weight = 10
+
+[[menus.main]]
+  name = "分類"
+  pageRef = "categories"
+  weight = 20
+
+[[menus.main]]
+  name = "標籤"
+  pageRef = "tags"
+  weight = 30
+
+[[menus.main]]
+  name = "關於"
+  pageRef = "about"
+  weight = 40
+
+[[menus.main]]
+  name = "RSS"
+  url = "/index.xml"
+  weight = 50

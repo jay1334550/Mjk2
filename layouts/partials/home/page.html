@@ -1,0 +1,11 @@
+<section class="mj-ocean" aria-label="Mjk2 動態鯨魚首頁">
+  <canvas class="mj-ocean-canvas" aria-hidden="true"></canvas>
+  <div class="mj-ocean-status"><span aria-hidden="true"></span> MJK2 / OCEAN SIGNAL <button type="button" class="mj-ocean-toggle" aria-label="暫停動畫">Ⅱ PAUSE</button></div>
+  <div class="mj-ocean-content">
+    <p class="mj-ocean-kicker">DIGITAL OCEAN / 001</p>
+    <h1>{{ .Title }}</h1>
+    <div class="mj-ocean-copy">{{ .Content }}</div>
+  </div>
+</section>
+<link rel="stylesheet" href="{{ "css/ocean.css" | relURL }}">
+<script src="{{ "js/ocean.js" | relURL }}" defer></script>
