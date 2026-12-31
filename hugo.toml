@@ -40,9 +40,9 @@ theme = 'blowfish'
 
   [params.giscus]
     repo = "jay1334550/Mjk2"
-    repoId = ""
+    repoId = "R_kgDOWnm8aA"
     category = "Announcements"
-    categoryId = ""
+    categoryId = "DIC_kwDOWnm8aM4DO12i"
 
 [[menus.main]]
   name = "文章"
