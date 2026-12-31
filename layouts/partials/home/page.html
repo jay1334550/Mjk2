@@ -9,3 +9,17 @@
 </section>
 <link rel="stylesheet" href="{{ "css/ocean.css" | relURL }}">
 <script src="{{ "js/ocean.js" | relURL }}" defer></script>
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+{{ $featured := where $posts "Params.tags" "intersect" (slice "精選") }}
+<section class="mt-12 mb-8" aria-labelledby="featured-posts-title">
+  <h2 id="featured-posts-title" class="text-2xl font-extrabold mb-6">精選文章</h2>
+  {{ if $featured }}
+    <div class="article-list w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+      {{ range $featured.ByDate.Reverse }}
+        {{ partial "article-link/card.html" . }}
+      {{ end }}
+    </div>
+  {{ else }}
+    <p class="text-neutral-500 dark:text-neutral-400">精選文章準備中。</p>
+  {{ end }}
+</section>
