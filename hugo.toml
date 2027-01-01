@@ -19,6 +19,7 @@ theme = 'blowfish'
     layout = "page"
 
   [params.article]
+    showWordCount = false
     showHero = true
     heroStyle = "big"
     showComments = true
