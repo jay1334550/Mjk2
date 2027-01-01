@@ -1,0 +1,5 @@
+<span class="inline-flex items-center gap-1" title="文章瀏覽數">
+  <span aria-hidden="true">{{ partial "icon.html" "eye" }}</span>
+  <span data-mj-views="{{ .RelPermalink }}" aria-label="瀏覽數">—</span>
+</span>
+<script src="{{ "js/views.js" | relURL }}" defer></script>
