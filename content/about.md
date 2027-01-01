@@ -4,6 +4,8 @@ title: "關於本站"
 
 Mjk2 是一個個人部落格，使用 Nomo 撰寫 Markdown，並以 Hugo 和 Blowfish 建置。
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=500&width=435&lines=Who+am+I+%3F;Mjk2)](https://git.io/typing-svg)
+
 ## **我的專案:**
 
 **MineNexus: [https://jay1334550.github.io/MineNexus/](https://jay1334550.github.io/MineNexus/)**

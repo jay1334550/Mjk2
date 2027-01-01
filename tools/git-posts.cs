@@ -99,7 +99,6 @@ class GitPosts : Form
     {
         if (list.SelectedIndex < 0 || String.IsNullOrWhiteSpace(message.Text)) return;
         string path = "content/posts/" + posts[list.SelectedIndex];
-        if (MessageBox.Show("提交並推送 " + path + "？", "確認發布", MessageBoxButtons.YesNo) != DialogResult.Yes) return;
         string commitMessage = message.Text;
         publish.Enabled = false;
         list.Enabled = false;
@@ -117,7 +116,6 @@ class GitPosts : Form
             publish.Enabled = true;
             list.Enabled = true;
             output.Text = a.Error == null ? "推送完成。\n" + a.Result : a.Error.Message;
-            MessageBox.Show(output.Text, "Mjk2 Git");
             worker.Dispose();
         };
         worker.RunWorkerAsync();
