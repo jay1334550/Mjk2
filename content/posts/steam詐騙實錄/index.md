@@ -32,14 +32,14 @@ categories: ["資安"]
 
 
 
-![DD824533-F7CE-4E03-B889-14BA6986D621.png](<./assets/nomo-img-84fa883f21b2c627b95c4fcf.png>){width=75%}
+![DD824533-F7CE-4E03-B889-14BA6986D621.png](<./assets/nomo-img-84fa883f21b2c627b95c4fcf.png>)
 
 > [!NOTE]
 > **為什麼使用短網址?**
 > 
 > 很簡單:因為不會被discord偵測為詐騙網站被封號，而為什麼我會知道呢?請看vcr
 > 
-> ![1AD2AFF3-6A48-44E1-9D9D-079B3CF4427E.jpg](<./assets/nomo-img-754bb40f37dd8c7cde443297.jpg>){width=50%}
+> ![1AD2AFF3-6A48-44E1-9D9D-079B3CF4427E.jpg](<./assets/nomo-img-754bb40f37dd8c7cde443297.jpg>)
 
 🔼可以看到域名也是經典的拼寫錯誤
 
