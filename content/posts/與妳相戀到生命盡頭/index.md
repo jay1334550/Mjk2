@@ -51,7 +51,7 @@ categories: ["測評"]
 
 
 ![2.jpg](<./assets/nomo-img-6a6447ecd6b481f35eddbd44.jpg>)
-﻿*送一張賀圖﻿*
+﻿*送一張賀圖﻿*     *[來自X](https://x.com/anime_kimishinu/status/2102699502347911551?Dk=dRKagrSRKohI7NxHNro&amp;s=46)*
 ## 結論
 推薦指數：4.5/5
 必看，動畫漫畫皆可，細節和伏筆非常多，一定要認真看。另外動畫op音樂真的很好聽，很推薦試試。
