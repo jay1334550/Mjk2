@@ -3,7 +3,7 @@ title: "《與妳相戀到生命盡頭》最佳必品作品"
 date: 2026-12-31
 draft: false
 description: "2026百合番"
-tags: ["動漫","精選"]
+tags: ["二次元","精選"]
 categories: ["測評"]
 ---
 
